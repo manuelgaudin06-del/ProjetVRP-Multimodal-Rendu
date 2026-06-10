@@ -1,0 +1,31 @@
+# ==============================================================================
+# INSTRUCTIONS D'INSTALLATION TRÈS SIMPLES (Pour débutants)
+# ==============================================================================
+# Si vous n'avez rien d'installé sur votre PC (à part Office), suivez ces étapes :
+# 
+# 1. Téléchargez Python (version 3) sur le site officiel : https://www.python.org/downloads/
+# 2. Lancez l'installateur téléchargé.
+#    /!\ ATTENTION : C'est l'étape la plus importante !
+#    Au tout début de l'installation, tout en bas de la fenêtre, 
+#    COCHEZ IMPÉRATIVEMENT LA CASE "Add python.exe to PATH".
+#    Cliquez ensuite sur "Install Now".
+# 3. Une fois Python installé, ouvrez le programme "Invite de commandes" 
+#    (Tapez "cmd" dans la barre de recherche de Windows).
+# 4. Dans la fenêtre noire qui s'ouvre, copiez-collez cette commande puis appuyez sur Entrée :
+#    pip install -r requirements.txt
+#    (Si cela ne marche pas, naviguez d'abord dans le dossier avec "cd" ou ouvrez l'invite de commande directement depuis le dossier).
+# 5. C'est fini ! Vous pouvez maintenant double-cliquer sur "lancer_site.bat" pour utiliser l'application.
+# ==============================================================================
+
+networkx>=3.1
+plotly>=5.15
+folium>=0.14
+streamlit>=1.35
+streamlit-folium>=0.20
+requests>=2.31
+flask>=3.0          # serveur web de l'interface Apple (server.py)
+
+# Optimisation exacte des instances moyennes : PLNE/DFJ via CBC (src/algorithms/methods/exact_milp.py).
+# Held-Karp et le recuit simulé restent en Python pur ; PuLP n'apporte que le solveur MILP (CBC embarqué).
+pulp>=2.7,<4        # solveur MILP (CBC) — méthode exacte scalable (TSP mono-camion 17-40 villes)
+# ortools>=9.7      # non utilisé (gardé pour mémoire)
